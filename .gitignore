@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.gstack/
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Local planning/design docs (kept out of the repo by request)
+PLAN.md
+DESIGN.md
+TODOS.md

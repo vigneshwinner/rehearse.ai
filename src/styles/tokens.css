@@ -1,0 +1,79 @@
+/* DESIGN.md — Green Room base + Marquee swing. Single source of visual truth. */
+
+:root {
+  /* color — dark-first */
+  --base: #17151a;
+  --surface: #211e24;
+  --raise: #2a262f;
+  --blackout: #0c0b0e;
+  --text: #ede7dc;
+  --muted: #9c9488;
+  --faint: #6e6659;
+  --rule: #332e38;
+  --rule-hot: #4a4350;
+  --brass: #c2a25a;
+  --brass-dim: #8a7440;
+
+  /* semantic — 2px left rule + mono label only, never fills */
+  --ok: #7fa07a;
+  --warn: #d8944a;
+  --error: #ce5b50; /* SYSTEM FAILURE ONLY — never on coach notes */
+
+  /* type */
+  --serif: 'Instrument Serif', Georgia, serif;
+  --sans: 'DM Sans', sans-serif;
+  --mono: 'Geist Mono', ui-monospace, monospace;
+
+  --t-marquee-xl: 88px;
+  --t-marquee-lg: 64px;
+  --t-marquee-md: 44px;
+  --t-display: 26px;
+  --t-display-sm: 21px;
+  --t-body-lg: 18px;
+  --t-body: 16px;
+  --t-sm: 14px;
+  --t-data: 13px;
+  --t-slug: 11px;
+
+  /* spacing — base 4 */
+  --s1: 2px;
+  --s2: 4px;
+  --s3: 8px;
+  --s4: 12px;
+  --s5: 16px;
+  --s6: 24px;
+  --s7: 36px;
+  --s8: 56px;
+  --s9: 80px;
+  --s10: 120px;
+
+  /* motion */
+  --ease-enter: cubic-bezier(0.2, 0.8, 0.3, 1);
+  --dur-micro: 90ms;
+  --dur-short: 160ms;
+  --dur-med: 260ms;
+  --dur-long: 420ms;
+}
+
+/* light mode — secondary; same design, parchment surfaces */
+[data-theme='light'] {
+  --base: #f2efe8;
+  --surface: #faf8f3;
+  --raise: #e8e4da;
+  --text: #1a1813;
+  --muted: #5f5a4e;
+  --faint: #8a8477;
+  --rule: #dad5c8;
+  --rule-hot: #bfb8a8;
+  --brass: #8a6d25;
+  --brass-dim: #b9a46f;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-micro: 0ms;
+    --dur-short: 0ms;
+    --dur-med: 0ms;
+    --dur-long: 0ms;
+  }
+}
